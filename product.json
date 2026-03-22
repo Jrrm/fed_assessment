@@ -1,0 +1,45 @@
+{
+"product" : [{
+    "image": "photos/cable-signature-passion-bangle.png",
+    "name": "Cable Signature Passion Bangle",
+    "brand": "Charriol",
+    "price": "10500",
+    "desc": ["Steel", "Yellow Gold", "S, M, L, XL"]
+},
+{
+    "image": "photos/celtic-barrel-bangle.png",
+    "name": "Celtic Barrel Bangle",
+    "brand": "Charriol",
+    "price": "8900",
+    "desc": ["Steel", "Steel", "S, M, L, XL"]
+},
+{
+    "image": "photos/celtic-bourse-bangle.png",
+    "name": "Celtic Bourse Bangle",
+    "brand": "Charriol",
+    "price": "10900",
+    "desc": ["Steel", "Yellow Gold", "S, M, L"]
+},
+{
+    "image": "photos/celtic-knot-bangle.png",
+    "name": "Celtic Knot Bangle",
+    "brand": "Charriol",
+    "price": "13100",
+    "desc": ["Yellow Gold", "Steel", "S, M, L"]
+},
+{
+    "image": "photos/celtic-urban-bangle.png",
+    "name": "Celtic Urban Bangle",
+    "brand": "Charriol",
+    "price": "16300",
+    "desc": ["Black & Blue", "Steel", "S, M, L, XL"]
+},
+{
+    "image": "photos/forever-magnifique-necklace-40-zirconia.png",
+    "name": "Forever Magnifique Necklace 40 Zirconia",
+    "brand": "Charriol",
+    "price": "15300",
+    "desc": ["Yellow Gold", "Yellow Gold", "40cm to 50cm"]
+}
+]
+}

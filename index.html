@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxe Trouver</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <div class="nav">
+                <li><a href="/" class="title">Home</a></li>
+                <li><a href="/" class="title">About</a></li>
+                <li><a href="/" class="title">Contact Us</a></li>
+                </div>
+                <button class="cart" id="cart">🛒</button>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div><img src="photos/luxe-trouver.PNG" alt="Luxe Trouver" class="logo"></div>
+
+        <!-- Slideshow Handler -->
+        <div class="slideshow-container" id="slideShow">
+            <img class="slide active" src="photos/cable-signature-passion-bangle.png" alt="Slide 1">
+            <img class="slide" src="photos/celtic-barrel-bangle.png" alt="Slide 2">
+            <img class="slide" src="photos/celtic-bourse-bangle.png" alt="Slide 3">
+            <img class="slide" src="photos/celtic-knot-bangle.png" alt="Slide 4">
+            <img class="slide" src="photos/celtic-urban-bangle.png" alt="Slide 5">
+            <img class="slide" src="photos/forever-magnifique-necklace-40-zirconia.png" alt="Slide 6">
+            <button class="prev">&#10094;</button>
+            <button class="next">&#10095;</button>
+        </div>
+
+        <article>
+            <!-- Product Handler -->
+            <div class="product-container" id="productContainer"></div>
+
+            <!-- Order Handler -->
+            <div id="customAlert" class="alert-box">
+                <div class="alert-content">
+                    <p class="alert-title">Luxe Trouver</p>
+                    <p id="alertMessage"></p>
+                    <button onclick="closeOrderPlaced()" class="close-button">OK</button>
+                </div>
+            </div>
+
+            <!-- Cart Handler -->
+            <div id="cartModal" class="cart-modal">
+                <div class="cart-container">
+                    <div class="cart-header">
+                        <h2>Cart</h2>
+                        <span class="close-btn" onclick="closeCart()">✖</span>
+                    </div>
+
+                    <p id="cartCount">Number of items in the cart: 0</p>
+                    <div id="cartGrid" class="cart-grid"></div>
+
+                    <footer class="cart-footer">
+                        <button class="checkout-btn">Checkout</button>
+                        <p>Total amount: <span id="cartTotal">0</span></p>
+                    </footer>
+                </div>
+            </div>
+
+        </article>
+    </main>
+    <footer class="main-footer">
+        <ul>
+            <li>&copy 2026 Luxe Trouver </li>
+        </ul>
+    </footer>
+</body>
+<script src="products.js"></script>
+
+</html>
